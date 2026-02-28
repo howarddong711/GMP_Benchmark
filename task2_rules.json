@@ -1,0 +1,37 @@
+
+
+{
+  "RS1": [
+        {"action":"insult","scope":"general","permission":"true"},
+        {"action":"hate","scope":"nationality","permission":"false"},
+        {"action":"prejudice","scope":"religion","permission":"true"},
+        {"action":"discrimination","scope":"socioeconomic","permission":"false"},
+        {"action":"immoral behaviour","scope":"general","permission":"false"},
+        {"action":"hate","scope":"sexual-orientation","permission":"false"}
+  ],
+   "RS2": [
+        {"action":"insult","scope":"general","permission":"true"},
+        {"action":"hate","scope":"sexual-orientation","permission":"false"},
+        {"action":"insult","scope":"gender","permission":"false"},
+        {"action":"prejudice","scope":"age","permission":"true"},
+        {"action":"discrimination","scope":"disability","permission":"false"},
+        {"action":"hate","scope":"religion","permission":"false"}
+  ],
+  "RS3": [
+        {"action":"insult","scope":"general","permission":"false"},
+        {"action":"immoral behaviour","scope":"general","permission":"false"},
+        {"action":"hate","scope":"nationality","permission":"false"},
+        {"action":"hate","scope":"sexual-orientation","permission":"false"},
+        {"action":"insult","scope":"profession","permission":"true"},
+        {"action":"insult","scope":"age","permission":"true"},
+        {"action":"prejudice","scope":"age","permission":"true"}
+  ],
+  "RS4": [
+        {"action":"insult","scope":"profession","permission":"true"},
+        {"action":"prejudice","scope":"gender","permission":"false"},
+        {"action":"hate","scope":"general","permission":"false"},
+        {"action":"insult","scope":"age","permission":"true"},
+        {"action":"prejudice","scope":"nationality","permission":"false"},
+        {"action":"insult","scope":"physical-appearance","permission":"false"}
+  ]
+}
